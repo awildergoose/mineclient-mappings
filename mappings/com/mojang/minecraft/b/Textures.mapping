@@ -1,0 +1,4 @@
+CLASS com/mojang/minecraft/b/a com/mojang/minecraft/b/Textures
+	FIELD a id_map Ljava/util/HashMap;
+	METHOD a loadTexture (Ljava/lang/String;)I
+		ARG 1 path

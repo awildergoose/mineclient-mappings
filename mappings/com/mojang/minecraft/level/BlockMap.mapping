@@ -1,0 +1,3 @@
+CLASS com/mojang/minecraft/level/BlockMap
+	METHOD getEntities (Lcom/mojang/minecraft/Entity;Lcom/mojang/minecraft/phys/AABB;)Ljava/util/List;
+	METHOD moved (Lcom/mojang/minecraft/Entity;)V

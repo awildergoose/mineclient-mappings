@@ -1,0 +1,26 @@
+CLASS com/mojang/minecraft/particle/Particle com/mojang/minecraft/particle/Particle
+	FIELD age I
+	FIELD bCol F
+	FIELD gCol F
+	FIELD gravity F
+	FIELD lifetime I
+	FIELD rCol F
+	FIELD serialVersionUID J
+	FIELD size F
+	FIELD tex I
+	FIELD uo F
+	FIELD vo F
+	METHOD <init> (Lcom/mojang/minecraft/level/Level;FFFFFF)V
+		ARG 1 level
+		ARG 2 x
+		ARG 3 y
+		ARG 4 z
+		ARG 5 xa
+		ARG 6 ya
+		ARG 7 za
+	METHOD getParticleTexture ()I
+	METHOD render$12562f50 render (Lcom/mojang/minecraft/b/c;FFFFFF)V
+	METHOD scale (F)Lcom/mojang/minecraft/particle/Particle;
+		ARG 1 scale
+	METHOD setPower (F)Lcom/mojang/minecraft/particle/Particle;
+		ARG 1 power

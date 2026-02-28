@@ -1,0 +1,4 @@
+CLASS com/mojang/minecraft/particle/SmokeParticle com/mojang/minecraft/particle/SmokeParticle
+	FIELD serialVersionUID J
+	METHOD <init> (Lcom/mojang/minecraft/level/Level;FFF)V
+		ARG 1 level

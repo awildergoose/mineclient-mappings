@@ -1,0 +1,3 @@
+CLASS com/mojang/minecraft/player/Player com/mojang/minecraft/player/Player
+	FIELD arrows I
+	METHOD addResource (I)Z

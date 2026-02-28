@@ -1,0 +1,15 @@
+CLASS com/mojang/minecraft/level/Level com/mojang/minecraft/level/Level
+	FIELD blockMap Lcom/mojang/minecraft/level/BlockMap;
+	FIELD particleEngine$13e306ae particleEngine Lcom/mojang/minecraft/particle/a;
+	FIELD rotSpawn F
+	FIELD xSpawn I
+	FIELD ySpawn I
+	FIELD zSpawn I
+	METHOD addEntity (Lcom/mojang/minecraft/Entity;)V
+	METHOD containsAnyLiquid (Lcom/mojang/minecraft/phys/AABB;)Z
+	METHOD containsLiquid (Lcom/mojang/minecraft/phys/AABB;Lcom/mojang/minecraft/level/b/a;)Z
+	METHOD explode (Lcom/mojang/minecraft/Entity;FFFF)V
+	METHOD getBrightness (III)F
+	METHOD getCubes (Lcom/mojang/minecraft/phys/AABB;)Ljava/util/ArrayList;
+	METHOD getTile (III)I
+	METHOD playSound (Ljava/lang/String;Lcom/mojang/minecraft/Entity;FF)V

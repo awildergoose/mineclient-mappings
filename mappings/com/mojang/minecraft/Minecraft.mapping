@@ -1,0 +1,7 @@
+CLASS com/mojang/minecraft/l com/mojang/minecraft/Minecraft
+	METHOD <init> (Ljava/awt/Canvas;Lcom/mojang/minecraft/MinecraftApplet;IIZ)V
+		ARG 1 canvas
+		ARG 2 minecraftApplet
+		ARG 3 e
+	METHOD a checkGlError (Ljava/lang/String;)V
+		ARG 0 s

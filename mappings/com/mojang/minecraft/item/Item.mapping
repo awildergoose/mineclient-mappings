@@ -1,0 +1,11 @@
+CLASS com/mojang/minecraft/item/Item com/mojang/minecraft/item/Item
+	FIELD age I
+	FIELD resource I
+	FIELD rot F
+	FIELD tickCount I
+	FIELD xd F
+	FIELD yd F
+	FIELD zd F
+	METHOD <init> (Lcom/mojang/minecraft/level/Level;FFFI)V
+		ARG 1 level
+	METHOD initModels ()V
