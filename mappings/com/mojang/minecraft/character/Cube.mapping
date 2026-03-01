@@ -1,0 +1,19 @@
+CLASS com/mojang/minecraft/a/n com/mojang/minecraft/character/Cube
+	FIELD a vertices [Lcom/mojang/minecraft/a/l;
+	FIELD b polygons [Lcom/mojang/minecraft/a/i;
+	FIELD i compiled Z
+	FIELD j list I
+	FIELD m xTexOffs I
+	FIELD n yTexOffs I
+	METHOD <init> (II)V
+		ARG 1 xTexOffs
+		ARG 2 yTexOffs
+	METHOD a render (F)V
+	METHOD a addBox (FFFIIIF)V
+		ARG 1 x0
+		ARG 2 y0
+		ARG 3 z0
+		ARG 4 w
+		ARG 5 h
+		ARG 6 d
+	METHOD b compile (F)V

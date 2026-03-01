@@ -1,1 +1,11 @@
 CLASS com/mojang/minecraft/MinecraftApplet com/mojang/minecraft/MinecraftApplet
+	FIELD canvas Ljava/awt/Canvas;
+	FIELD minecraft Lcom/mojang/minecraft/l;
+	FIELD serialVersionUID J
+	FIELD thread Ljava/lang/Thread;
+	METHOD destroy ()V
+	METHOD init ()V
+	METHOD start ()V
+	METHOD startGameThread ()V
+	METHOD stop ()V
+	METHOD stopGameThread ()V

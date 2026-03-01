@@ -1,0 +1,7 @@
+CLASS com/mojang/minecraft/mob/Sheep com/mojang/minecraft/mob/Sheep
+	FIELD graze F
+	FIELD grazeO F
+	FIELD grazingTime I
+	FIELD grazing Z
+	FIELD hasFur Z
+	CLASS 1 SheepAI

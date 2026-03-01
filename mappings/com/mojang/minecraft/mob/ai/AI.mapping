@@ -1,0 +1,10 @@
+CLASS com/mojang/minecraft/mob/ai/AI com/mojang/minecraft/mob/ai/AI
+	FIELD defaultLookAngle I
+	FIELD serialVersionUID J
+	METHOD beforeRemove ()V
+	METHOD hurt (Lcom/mojang/minecraft/Entity;I)V
+		ARG 1 entity
+		ARG 2 amount
+	METHOD tick (Lcom/mojang/minecraft/level/Level;Lcom/mojang/minecraft/mob/Mob;)V
+		ARG 1 level
+		ARG 2 mob

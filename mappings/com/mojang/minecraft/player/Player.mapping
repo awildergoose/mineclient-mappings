@@ -1,3 +1,16 @@
 CLASS com/mojang/minecraft/player/Player com/mojang/minecraft/player/Player
+	FIELD MAX_ARROWS I
+	FIELD MAX_HEALTH I
 	FIELD arrows I
+	FIELD bob F
+	FIELD input Lcom/mojang/minecraft/player/a;
+	FIELD inventory Lcom/mojang/minecraft/player/Inventory;
+	FIELD newTexture Ljava/awt/image/BufferedImage;
+	FIELD oBob F
+	FIELD score I
+	FIELD userType B
 	METHOD addResource (I)Z
+	METHOD getModel ()Lcom/mojang/minecraft/a/k;
+	METHOD getScore ()I
+	METHOD releaseAllKeys ()V
+	METHOD setKey (IZ)V

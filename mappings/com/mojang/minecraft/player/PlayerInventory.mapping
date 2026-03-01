@@ -1,0 +1,15 @@
+CLASS com/mojang/minecraft/player/Inventory com/mojang/minecraft/player/PlayerInventory
+	FIELD POP_TIME_DURATION I
+	FIELD count [I
+	FIELD popTime [I
+	FIELD selected I
+	FIELD serialVersionUID J
+	FIELD slots [I
+	METHOD addResource (I)Z
+	METHOD getSelected ()I
+	METHOD grabTexture (IZ)V
+	METHOD removeResource (I)Z
+	METHOD replaceSlot (I)V
+	METHOD replaceSlot (Lcom/mojang/minecraft/level/tile/a;)V
+	METHOD swapPaint (I)V
+	METHOD tick ()V

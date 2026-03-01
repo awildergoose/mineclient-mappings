@@ -1,0 +1,58 @@
+CLASS com/mojang/minecraft/level/tile/a com/mojang/minecraft/level/tile/Block
+	FIELD a random Ljava/util/Random;
+	FIELD ab tex I
+	FIELD ac id I
+	FIELD ae xx0 F
+	FIELD af yy0 F
+	FIELD ag zz0 F
+	FIELD ah xx1 F
+	FIELD ai yy1 F
+	FIELD aj zz1 F
+	FIELD b tiles [Lcom/mojang/minecraft/level/tile/a;
+	FIELD c shouldTick [Z
+	METHOD <init> (I)V
+		ARG 1 id
+	METHOD a setShape (FFFFFF)V
+		ARG 1 u0
+		ARG 2 u1
+		ARG 3 v0
+		ARG 4 v1
+		ARG 5 x0
+		ARG 6 x1
+	METHOD a (Lcom/mojang/minecraft/b/c;)V
+		ARG 1 t
+	METHOD a renderFace (Lcom/mojang/minecraft/b/c;IIII)V
+		ARG 1 t
+		ARG 2 x
+		ARG 3 y
+		ARG 4 z
+		ARG 5 tex
+	METHOD a renderFace (Lcom/mojang/minecraft/b/c;IIIII)V
+		ARG 1 t
+		ARG 2 x
+		ARG 3 y
+		ARG 4 z
+		ARG 5 face
+		ARG 6 tex
+	METHOD a (Lcom/mojang/minecraft/level/Level;IIIF)V
+		ARG 1 level
+	METHOD a destroy (Lcom/mojang/minecraft/level/Level;IIILcom/mojang/minecraft/particle/a;)V
+		ARG 1 level
+		ARG 2 x
+		ARG 3 y
+		ARG 4 z
+		ARG 5 particleEngine
+	METHOD a (Lcom/mojang/minecraft/level/tile/Tile$SoundType;FFF)Lcom/mojang/minecraft/level/tile/a;
+		ARG 1 soundType
+	METHOD a setTicking (Z)V
+		ARG 1 tick
+	METHOD b getTexture (I)I
+		ARG 1 face
+	METHOD b (Lcom/mojang/minecraft/b/c;)V
+		ARG 1 t
+	METHOD b render (Lcom/mojang/minecraft/b/c;IIII)V
+		ARG 1 t
+		ARG 2 x
+		ARG 3 y
+		ARG 4 z
+		ARG 5 face

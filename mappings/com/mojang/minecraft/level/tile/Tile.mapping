@@ -1,0 +1,4 @@
+CLASS com/mojang/minecraft/level/tile/Tile
+	CLASS SoundType SoundType
+		METHOD getPitch ()F
+		METHOD getVolume ()F

@@ -1,3 +1,40 @@
 CLASS com/mojang/minecraft/level/BlockMap
+	FIELD all Ljava/util/List;
+	FIELD depth I
+	FIELD entityGrid [Ljava/util/List;
+	FIELD height I
+	FIELD serialVersionUID J
+	FIELD slot2 Lcom/mojang/minecraft/level/BlockMap$Slot;
+	FIELD slot Lcom/mojang/minecraft/level/BlockMap$Slot;
+	FIELD tmp Ljava/util/List;
+	FIELD width I
+	METHOD <init> (III)V
+		ARG 1 width
+		ARG 2 depth
+		ARG 3 height
+	METHOD access$000 width (Lcom/mojang/minecraft/level/BlockMap;)I
+		ARG 0 blockMap
+	METHOD access$100 depth (Lcom/mojang/minecraft/level/BlockMap;)I
+		ARG 0 blockMap
+	METHOD access$200 height (Lcom/mojang/minecraft/level/BlockMap;)I
+		ARG 0 blockMap
+	METHOD getEntities (Lcom/mojang/minecraft/Entity;FFFFFF)Ljava/util/List;
+		ARG 1 entity
+	METHOD getEntities (Lcom/mojang/minecraft/Entity;FFFFFFLjava/util/List;)Ljava/util/List;
+		ARG 1 entity
 	METHOD getEntities (Lcom/mojang/minecraft/Entity;Lcom/mojang/minecraft/phys/AABB;)Ljava/util/List;
+		ARG 1 entity
+		ARG 2 region
+	METHOD getEntities (Lcom/mojang/minecraft/Entity;Lcom/mojang/minecraft/phys/AABB;Ljava/util/List;)Ljava/util/List;
+		ARG 1 entity
+		ARG 2 region
+	METHOD insert (Lcom/mojang/minecraft/Entity;)V
+		ARG 1 entity
 	METHOD moved (Lcom/mojang/minecraft/Entity;)V
+		ARG 1 entity
+	METHOD remove (Lcom/mojang/minecraft/Entity;)V
+		ARG 1 entity
+	METHOD render$7127a881 render (Lcom/mojang/minecraft/a/c;Lcom/mojang/minecraft/b/i;Lcom/mojang/minecraft/b/a;F)V
+	CLASS Slot Slot
+		METHOD add (Lcom/mojang/minecraft/Entity;)V
+		METHOD remove (Lcom/mojang/minecraft/Entity;)V

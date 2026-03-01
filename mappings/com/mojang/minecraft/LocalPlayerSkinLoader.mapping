@@ -1,0 +1,5 @@
+CLASS com/mojang/minecraft/h com/mojang/minecraft/LocalPlayerSkinLoader
+	FIELD a minecraft Lcom/mojang/minecraft/l;
+	METHOD <init> (Lcom/mojang/minecraft/l;)V
+		ARG 1 minecraft
+	METHOD run ()V

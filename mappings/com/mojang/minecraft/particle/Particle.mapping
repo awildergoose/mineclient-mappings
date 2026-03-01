@@ -20,6 +20,7 @@ CLASS com/mojang/minecraft/particle/Particle com/mojang/minecraft/particle/Parti
 		ARG 7 za
 	METHOD getParticleTexture ()I
 	METHOD render$12562f50 render (Lcom/mojang/minecraft/b/c;FFFFFF)V
+		ARG 1 t
 	METHOD scale (F)Lcom/mojang/minecraft/particle/Particle;
 		ARG 1 scale
 	METHOD setPower (F)Lcom/mojang/minecraft/particle/Particle;

@@ -1,0 +1,5 @@
+CLASS com/mojang/minecraft/mob/ai/BasicAttackAI com/mojang/minecraft/mob/ai/BasicAttackAI
+	FIELD damage I
+	METHOD attack (Lcom/mojang/minecraft/Entity;)Z
+		ARG 1 entity
+	METHOD doAttack ()V

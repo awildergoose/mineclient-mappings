@@ -1,0 +1,22 @@
+CLASS com/mojang/minecraft/net/NetworkPlayer com/mojang/minecraft/net/NetworkPlayer
+	FIELD displayName Ljava/lang/String;
+	FIELD minecraft Lcom/mojang/minecraft/l;
+	FIELD moveQueue Ljava/util/List;
+	FIELD name Ljava/lang/String;
+	FIELD newTexture Ljava/awt/image/BufferedImage;
+	FIELD textures$7a7c7041 textures Lcom/mojang/minecraft/b/a;
+	FIELD xp I
+	FIELD yp I
+	FIELD zp I
+	METHOD <init> (Lcom/mojang/minecraft/l;ILjava/lang/String;IIIFF)V
+		ARG 1 minecraft
+		ARG 3 displayName
+		ARG 4 xp
+		ARG 5 yp
+		ARG 6 zp
+		ARG 7 yRot
+		ARG 8 xRot
+	METHOD clear ()V
+	METHOD queue (BBB)V
+	METHOD queue (FF)V
+	METHOD teleport (SSSFF)V

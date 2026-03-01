@@ -1,15 +1,52 @@
 CLASS com/mojang/minecraft/level/Level com/mojang/minecraft/level/Level
 	FIELD blockMap Lcom/mojang/minecraft/level/BlockMap;
+	FIELD blocks [B
+	FIELD cloudColor I
+	FIELD createTime J
+	FIELD creativeMode Z
+	FIELD creator Ljava/lang/String;
+	FIELD depth I
+	FIELD fogColor I
+	FIELD growTrees Z
+	FIELD height I
+	FIELD name Ljava/lang/String;
+	FIELD networkMode Z
 	FIELD particleEngine$13e306ae particleEngine Lcom/mojang/minecraft/particle/a;
+	FIELD player Lcom/mojang/minecraft/Entity;
+	FIELD random Ljava/util/Random;
 	FIELD rotSpawn F
+	FIELD serialVersionUID J
+	FIELD skyColor I
+	FIELD tickCount I
+	FIELD unprocessed I
+	FIELD waterLevel I
+	FIELD width I
 	FIELD xSpawn I
 	FIELD ySpawn I
 	FIELD zSpawn I
 	METHOD addEntity (Lcom/mojang/minecraft/Entity;)V
+	METHOD addListener$74652038 addListener (Lcom/mojang/minecraft/b/g;)V
 	METHOD containsAnyLiquid (Lcom/mojang/minecraft/phys/AABB;)Z
+		ARG 1 region
 	METHOD containsLiquid (Lcom/mojang/minecraft/phys/AABB;Lcom/mojang/minecraft/level/b/a;)Z
-	METHOD explode (Lcom/mojang/minecraft/Entity;FFFF)V
+		ARG 1 region
+	METHOD findEntities (Lcom/mojang/minecraft/Entity;Lcom/mojang/minecraft/phys/AABB;)Ljava/util/List;
+		ARG 1 entity
+		ARG 2 region
 	METHOD getBrightness (III)F
+	METHOD getCaveness (Lcom/mojang/minecraft/Entity;)F
+		ARG 1 entity
 	METHOD getCubes (Lcom/mojang/minecraft/phys/AABB;)Ljava/util/ArrayList;
-	METHOD getTile (III)I
+		ARG 1 region
+	METHOD isFree (Lcom/mojang/minecraft/phys/AABB;)Z
+		ARG 1 region
+	METHOD isSolidTile (III)Z
 	METHOD playSound (Ljava/lang/String;Lcom/mojang/minecraft/Entity;FF)V
+		ARG 1 name
+		ARG 2 entity
+	METHOD removeListener$74652038 removeListener (Lcom/mojang/minecraft/b/g;)V
+	METHOD setData (III[B)V
+		ARG 1 width
+		ARG 2 depth
+		ARG 3 height
+		ARG 4 blocks

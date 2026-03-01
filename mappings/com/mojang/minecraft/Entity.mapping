@@ -53,26 +53,23 @@ CLASS com/mojang/minecraft/Entity com/mojang/minecraft/Entity
 	METHOD distanceToSqr (Lcom/mojang/minecraft/Entity;)F
 		ARG 1 entity
 	METHOD getBrightness (F)F
-	METHOD getTexture ()I
 	METHOD hurt (Lcom/mojang/minecraft/Entity;I)V
 		ARG 1 entity
 		ARG 2 damage
 	METHOD interpolateTurn (FF)V
 		ARG 1 xRot
 		ARG 2 yRot
-	METHOD intersects (FFFFFF)Z
-	METHOD isCreativeModeAllowed ()Z
-	METHOD isFree (FFF)Z
-	METHOD isFree (FFFF)Z
 	METHOD isInLava ()Z
 	METHOD isInWater ()Z
 	METHOD isLit ()Z
-	METHOD isPickable ()Z
-	METHOD isShootable ()Z
 	METHOD isUnderWater ()Z
-	METHOD move (FFF)V
 	METHOD moveRelative (FFF)V
 	METHOD moveTo (FFFFF)V
+		ARG 1 x
+		ARG 2 y
+		ARG 3 z
+		ARG 4 xRot
+		ARG 5 yRot
 	METHOD playSound (Ljava/lang/String;FF)V
 	METHOD playerTouch (Lcom/mojang/minecraft/Entity;)V
 		ARG 1 entity
@@ -84,22 +81,18 @@ CLASS com/mojang/minecraft/Entity com/mojang/minecraft/Entity
 		ARG 2 a
 	METHOD renderHover (Lcom/mojang/minecraft/b/a;F)V
 		ARG 1 textures
-	METHOD resetPos ()V
 	METHOD setLevel (Lcom/mojang/minecraft/level/Level;)V
+		ARG 1 level
 	METHOD setPos (FFF)V
 		ARG 1 x
 		ARG 2 y
 		ARG 3 z
-	METHOD setPos (Lcom/mojang/minecraft/net/b;)V
 	METHOD setRot (FF)V
 		ARG 1 xRot
 		ARG 2 yRot
 	METHOD setSize (FF)V
 		ARG 1 width
 		ARG 2 height
-	METHOD shouldRender (Lcom/mojang/minecraft/a/c;)Z
-	METHOD shouldRenderAtSqrDistance (F)Z
-	METHOD tick ()V
 	METHOD turn (FF)V
 		ARG 1 xRot
 		ARG 2 yRot

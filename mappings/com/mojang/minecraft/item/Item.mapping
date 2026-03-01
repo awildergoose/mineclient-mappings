@@ -8,4 +8,8 @@ CLASS com/mojang/minecraft/item/Item com/mojang/minecraft/item/Item
 	FIELD zd F
 	METHOD <init> (Lcom/mojang/minecraft/level/Level;FFFI)V
 		ARG 1 level
+		ARG 2 x
+		ARG 3 y
+		ARG 4 z
+		ARG 5 resource
 	METHOD initModels ()V

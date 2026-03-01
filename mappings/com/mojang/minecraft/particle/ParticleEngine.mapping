@@ -5,5 +5,5 @@ CLASS com/mojang/minecraft/particle/a com/mojang/minecraft/particle/ParticleEngi
 		ARG 1 level
 		ARG 2 textures
 	METHOD a tick ()V
-	METHOD a spawnEntityParticle (Lcom/mojang/minecraft/Entity;)V
+	METHOD a addParticle (Lcom/mojang/minecraft/Entity;)V
 		ARG 1 entity

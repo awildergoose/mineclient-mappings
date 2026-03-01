@@ -1,7 +1,17 @@
 CLASS com/mojang/minecraft/l com/mojang/minecraft/Minecraft
+	FIELD K cursor Lorg/lwjgl/input/Cursor;
+	FIELD b width I
+	FIELD c height I
+	FIELD d level Lcom/mojang/minecraft/level/Level;
+	FIELD f localPlayer Lcom/mojang/minecraft/player/Player;
+	FIELD g particleEngine Lcom/mojang/minecraft/particle/a;
+	FIELD j canvas Ljava/awt/Canvas;
+	FIELD l stopped Z
+	FIELD m textures Lcom/mojang/minecraft/b/a;
 	METHOD <init> (Ljava/awt/Canvas;Lcom/mojang/minecraft/MinecraftApplet;IIZ)V
 		ARG 1 canvas
 		ARG 2 minecraftApplet
 		ARG 3 e
 	METHOD a checkGlError (Ljava/lang/String;)V
 		ARG 0 s
+	METHOD run ()V

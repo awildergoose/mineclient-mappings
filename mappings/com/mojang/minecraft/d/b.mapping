@@ -1,0 +1,9 @@
+CLASS com/mojang/minecraft/d/b
+	METHOD a (Lcom/mojang/minecraft/level/Level;)V
+		ARG 1 level
+	METHOD a (Lcom/mojang/minecraft/player/Player;)V
+		ARG 1 player
+	METHOD b (Lcom/mojang/minecraft/level/Level;)V
+		ARG 1 level
+	METHOD b (Lcom/mojang/minecraft/player/Player;)V
+		ARG 1 player
